@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile & Skills</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; background:pink; }
+    header { background:#333; color:white; padding:20px; text-align:center; }
+    nav a { color:white; margin:0 15px; text-decoration:none; font-weight:bold; }
+    section { max-width:800px; margin:30px auto; background:white; padding:20px; border-radius:10px; }
+    .skills { margin:15px 0; }
+    .skill-bar { background:#ddd; border-radius:20px; overflow:hidden; margin-bottom:10px; }
+    .skill-fill { height:20px; color:white; text-align:right; padding-right:10px; line-height:20px; }
+    .html { width:30%; background:#e34c26; }
+    .css { width:80%; background:#264de4; }
+    .js { width:60%; background:#f0db4f; color:black; }
+    .python { width:70%; background:#3776ab; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Profile & Skills</h1>
+    <nav>
+      <a href="{{ url_for('home') }}">Home</a>
+      <a href="{{ url_for('profile') }}">Profile</a>
+      <a href="{{ url_for('about') }}">About</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Profile Information</h2>
+    <p><strong>Name:</strong> Sheina Mae Purugganan</p>
+    <p><strong>Phone:</strong> +63 912 345 6789</p>
+    <p><strong>Email:</strong> sheinamaepurugganan@gmail.com</p>
+    <p><strong>Short Bio:</strong> I am a beginner web developer who loves creating simple and beautiful websites.</p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skills">
+      <p>HTML</p>
+      <div class="skill-bar"><div class="skill-fill html">30%</div></div>
+
+      <p>CSS</p>
+      <div class="skill-bar"><div class="skill-fill css">80%</div></div>
+
+      <p>JavaScript</p>
+      <div class="skill-bar"><div class="skill-fill js">60%</div></div>
+
+      <p>Python</p>
+      <div class="skill-bar"><div class="skill-fill python">70%</div></div>
+    </div>
+  </section>
+</body>
+</html>
